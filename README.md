@@ -1,93 +1,75 @@
 <div align="center">
 
-<!-- Animated wave header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,50:2d2d2d,100:1a1a1a&height=180&section=header&text=Nevin%20Sijo&fontSize=42&fontColor=E8E6E3&animation=fadeIn&fontAlignY=35&desc=Founder%20%26%20CEO%20%C2%B7%20nezilio&descAlignY=55&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0D1117&height=160&section=header&text=Nevin%20Sijo&fontSize=40&fontColor=E6EDF3&animation=fadeIn&fontAlignY=35&desc=Founder%20%26%20CEO%20%C2%B7%20nezilio&descAlignY=55&descSize=15" width="100%" alt="header" />
 
 <br/>
 
-<!-- Main typing animation -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=32&duration=2800&pause=1000&color=E8E6E3&center=true&vCenter=true&width=700&lines=Building+tools+that+feel+inevitable;AI-native+product+studio;Clean+systems.+Precise+interfaces." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=28&duration=2800&pause=1200&color=E6EDF3&center=true&vCenter=true&width=680&lines=Building+tools+that+feel+inevitable;AI-native+product+studio;Clean+systems.+Precise+interfaces." alt="typing" />
 
 <br/>
 
-<!-- Secondary rotating lines -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&size=18&duration=2000&pause=800&color=A8A29E&center=true&vCenter=true&multiline=true&width=600&height=60&lines=nezilio+%C2%B7+Nezilio+CV+%C2%B7+AVEX+OS+%C2%B7+AngelBeats;Design+%C3%97+AI+%C3%97+Craft" alt="focus" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&size=16&duration=2200&pause=900&color=8B949E&center=true&vCenter=true&width=620&lines=nezilio+%C2%B7+Nezilio+CV+%C2%B7+AVEX+OS+%C2%B7+AngelBeats;Design+%C3%97+AI+%C3%97+Craft" alt="focus" />
 
 </div>
 
 <br/>
 
-<!-- Animated separator -->
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" />
-</div>
-
-<br/>
+---
 
 ### Currently building
 
-<div align="center">
-
-| Project | Status |
-|:--------|:-------|
+| Project | What it is |
+|:--------|:-----------|
 | **nezilio** | AI-native product studio |
 | **Nezilio CV** | Animated, living CVs |
-| **AVEX OS** | Windows visual transformation |
-| **AngelBeats** | Concert & choir tools |
-
-</div>
+| **AVEX OS** | Windows visual transformation platform |
+| **AngelBeats** | Concert & choir rehearsal tools |
 
 <br/>
 
-<!-- Animated skill bars -->
 <div align="center">
 
 ### Stack
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,go,flutter,dotnet,html,css,tailwind,git,github,vercel,cloudflare&theme=dark" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,python,go,flutter,dotnet,html,css,tailwind,git,github,vercel,cloudflare&theme=dark" alt="skills" />
 
 </div>
 
 <br/>
 
-<!-- Contribution snake -->
+<div align="center">
+
+### Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=nevinsijoonline-hash&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=E6EDF3&icon_color=8B949E&text_color=8B949E" height="160" alt="stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nevinsijoonline-hash&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E" height="160" alt="langs" />
+
+</div>
+
+<br/>
+
 <div align="center">
 
 ### Contributions
 
-![snake](https://raw.githubusercontent.com/nevinsijoonline-hash/nevinsijoonline-hash/output/github-contribution-grid-snake-dark.svg)
+<img src="https://raw.githubusercontent.com/nevinsijoonline-hash/nevinsijoonline-hash/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
 
 </div>
 
 <br/>
 
-<!-- Animated stats -->
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=nevinsijoonline-hash&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=E8E6E3&icon_color=A8A29E&text_color=A8A29E" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nevinsijoonline-hash&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=E8E6E3&text_color=A8A29E" height="165" />
-
-</div>
-
-<br/>
-
-<!-- Animated separator -->
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" />
-</div>
-
-<br/>
+---
 
 <div align="center">
 
 ### Connect
 
-[![Website](https://img.shields.io/badge/nezilio.com-1a1a1a?style=for-the-badge&logo=safari&logoColor=E8E6E3)](https://nezilio.com)
-[![GitHub](https://img.shields.io/badge/GitHub-1a1a1a?style=for-the-badge&logo=github&logoColor=E8E6E3)](https://github.com/nevinsijoonline-hash)
+[![Website](https://img.shields.io/badge/nezilio.com-0D1117?style=for-the-badge&logo=safari&logoColor=E6EDF3)](https://nezilio.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=E6EDF3)](https://github.com/nevinsijoonline-hash)
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=nevinsijoonline-hash&style=flat-square&color=1a1a1a" alt="profile views" />
+<img src="https://komarev.com/ghpvc/?username=nevinsijoonline-hash&style=flat-square&color=0D1117" alt="profile views" />
 
 <br/><br/>
 
@@ -95,5 +77,4 @@
 
 </div>
 
-<!-- Animated footer wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,50:2d2d2d,100:1a1a1a&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0D1117&height=90&section=footer" width="100%" alt="footer" />
