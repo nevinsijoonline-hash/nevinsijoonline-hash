@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**nevinsijoonline-hash/nevinsijoonline-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- subtle typing animation -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=28&duration=3000&pause=1200&color=E8E6E3&center=true&vCenter=true&width=600&lines=Nevin+Sijo;Founder+%26+CEO+%C2%B7+nezilio;Building+tools+that+feel+inevitable" alt="Nevin Sijo" />
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Founder & CEO** · [nezilio.com](https://nezilio.com)
+
+Building products at the intersection of design, AI, and craft.
+
+</div>
+
+---
+
+### Currently
+
+- **nezilio** — AI-native product studio
+- **Nezilio CV** — Animated, living CVs
+- **AVEX OS** — Windows visual transformation platform
+- **AngelBeats** — Concert & choir rehearsal tools
+
+### Focus
+
+Clean systems. Precise interfaces. Tools that respect attention.
+
+### Connect
+
+[nezilio.com](https://nezilio.com) · [GitHub](https://github.com/nevinsijoonline-hash)
+
+---
+
+<div align="center">
+
+<sub>Last refreshed · 10 Dec 2026</sub>
+
+</div>
