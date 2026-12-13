@@ -26,6 +26,6 @@ Clean systems. Precise interfaces. Tools that respect attention.
 
 <br/>
 
-<sub>Last refreshed · 12 Dec 2026</sub>
+<sub>Last refreshed · 13 Dec 2026</sub>
 
 </div>
