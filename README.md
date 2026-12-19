@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg?v=3" alt="Nevin Sijo — Founder of Nezilio" width="100%" />
+<img src="./assets/banner-nezilio.svg" alt="Nevin Sijo — Founder of Nezilio" width="100%" />
 
 <br/>
 

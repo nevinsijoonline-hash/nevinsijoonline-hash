@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Nevin Sijo - Founder of Nezilio">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset=".55" stop-color="#0b1026"/><stop offset="1" stop-color="#160a2e"/></linearGradient>
+<linearGradient id="wave1" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset=".5" stop-color="#f97316"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<linearGradient id="wave2" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="340" fill="url(#bg)"/>
+<g fill="none" stroke-linecap="round" filter="url(#blur)" opacity=".85">
+<path d="M-80 250 C180 130 360 330 620 210 S1040 90 1300 210" stroke="url(#wave1)" stroke-width="54">
+<animate attributeName="d" dur="9s" repeatCount="indefinite" values="M-80 250 C180 130 360 330 620 210 S1040 90 1300 210;M-80 210 C200 320 420 120 680 240 S1060 300 1300 160;M-80 250 C180 130 360 330 620 210 S1040 90 1300 210"/>
+</path>
+<path d="M-80 300 C220 190 430 360 700 250 S1080 150 1300 270" stroke="url(#wave2)" stroke-width="34" opacity=".7">
+<animate attributeName="d" dur="11s" repeatCount="indefinite" values="M-80 300 C220 190 430 360 700 250 S1080 150 1300 270;M-80 260 C240 350 460 180 720 290 S1100 320 1300 220;M-80 300 C220 190 430 360 700 250 S1080 150 1300 270"/>
+</path></g>
+<g fill="#fff"><circle cx="120" cy="70" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="1040" cy="60" r="2.5"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle><circle cx="930" cy="120" r="1.8"><animate attributeName="opacity" values=".3;1;.3" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="240" cy="120" r="1.6"><animate attributeName="opacity" values="1;.25;1" dur="3.4s" repeatCount="indefinite"/></circle></g>
+<g transform="translate(566,14) scale(0.108)" fill="#ffffff"><animate attributeName="opacity" values=".85;1;.85" dur="3s" repeatCount="indefinite"/>
+<circle cx="105" cy="105" r="100"/><circle cx="314" cy="416" r="100"/><circle cx="523" cy="727" r="100"/>
+<path d="M38 232 Q105 262 172 232 L172 638 Q105 608 38 638 Z"/>
+<path d="M247 110 Q314 140 381 110 L381 316 Q314 286 247 316 Z"/>
+<path d="M247 516 Q314 546 381 516 L381 722 Q314 692 247 722 Z"/>
+<path d="M456 232 Q523 262 590 232 L590 638 Q523 608 456 638 Z"/>
+</g>
+<text x="600" y="158" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="800" fill="#ffffff" letter-spacing="1">NEVIN SIJO</text>
+<text x="600" y="198" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" fill="#cbd5e1">Founder &amp; CEO · Nezilio</text>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" fill="#e2e8f0" text-anchor="middle">
+<text x="600" y="242" opacity="0">Building a programming language.<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.08;.28;.36;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="600" y="242" opacity="0">Building an operating system.<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.33;.41;.61;.69;1" dur="12s" repeatCount="indefinite"/></text>
+<text x="600" y="242" opacity="0">Building tools that feel inevitable.<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.66;.74;.94;1" dur="12s" repeatCount="indefinite"/></text>
+</g>
+<text x="600" y="306" text-anchor="middle" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="4" fill="#94a3b8">FAST · CLEAR · YOURS</text>
+</svg>
