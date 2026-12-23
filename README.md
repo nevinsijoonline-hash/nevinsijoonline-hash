@@ -35,7 +35,7 @@ Nezilio is currently **unfunded and bootstrapped**, and we are **recruiting** re
 | Project | What it is |
 | :--- | :--- |
 | **[Nezilio](https://www.nezilio.com)** | Global research centre and team for the universe and technology — [announcement](https://www.nezilio.com/announcement), [join us](https://www.nezilio.com/research/join) |
-| <img src="./assets/nezo-logo.svg?v=20261223d" alt="Nezo logo" height="30" /> **[Nezo](https://nezo.nezilio.com)** | Our own programming language — the main language for every upcoming Nezilio project |
+| <img src="./assets/nezo-logo-white.svg?v=20261223e" alt="Nezo logo" height="30" /> **[Nezo](https://nezo.nezilio.com)** | Our own programming language — the main language for every upcoming Nezilio project |
 | **AVEX OS** | An operating system by Nezilio — *Fast. Clear. Yours.* |
 | **[VEX AI](https://vex.nezilio.com)** | AI workspace — answers, writes, codes and creates images |
 | **[NMRT Research](https://www.nezilio.com/research/nmrt)** | Nevin Multilevel Reality Theory — a speculative model of reality, honestly labelled as such |
@@ -59,7 +59,7 @@ Nezilio is currently **unfunded and bootstrapped**, and we are **recruiting** re
 
 **Development** · **Security** · **Music & Dance** · **Fighting & Discipline**
 
-<img src="https://img.shields.io/badge/Nezo-2f6bff?style=flat-square&logo=codeforces&logoColor=white" alt="Nezo" />
+<img src="./assets/nezo-logo-white.svg?v=20261223e" alt="Nezo" height="22" /> <img src="https://img.shields.io/badge/Nezo-2f6bff?style=flat-square" alt="Nezo" />
 <img src="https://img.shields.io/badge/Rust-04060a?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
