@@ -59,7 +59,7 @@ Nezilio is currently **unfunded and bootstrapped**, and we are **recruiting** re
 
 **Development** · **Security** · **Music & Dance** · **Fighting & Discipline**
 
-<img src="./assets/nezo-logo-white.svg?v=20261223e" alt="Nezo" height="22" /> <img src="https://img.shields.io/badge/Nezo-2f6bff?style=flat-square" alt="Nezo" />
+<img src="./assets/nezo-badge.svg?v=20261223f" alt="Nezo" height="20" />
 <img src="https://img.shields.io/badge/Rust-04060a?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
