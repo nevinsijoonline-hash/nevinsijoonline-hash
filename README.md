@@ -1,12 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-elegant.svg" alt="Nevin Sebastian Sijo — Founder and CEO of Nezilio" width="100%" />
-
-<p>
-  <a href="https://www.nezilio.com"><img src="https://ceo.nezilio.com/assets/nezilio-logo.png?v=20261223c" alt="Nezilio logo" height="72" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://nezo.nezilio.com"><img src="https://nezo.nezilio.com/favicon.svg?v=20261223" alt="Nezo logo" height="72" /></a>
-</p>
+<img src="./assets/banner-elegant.svg?v=20261223d" alt="Nevin Sebastian Sijo — Founder and CEO of Nezilio" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&italic=true&size=25&duration=3200&pause=1100&color=5B92FF&center=true&vCenter=true&width=760&lines=Founder+%26+CEO+of+Nezilio;Building+the+stack+itself;Nezo-first%2C+always;Researching+the+universe%2C+building+the+future" alt="Founder and CEO of Nezilio — building the stack itself, Nezo-first" />
 
@@ -41,7 +35,7 @@ Nezilio is currently **unfunded and bootstrapped**, and we are **recruiting** re
 | Project | What it is |
 | :--- | :--- |
 | **[Nezilio](https://www.nezilio.com)** | Global research centre and team for the universe and technology — [announcement](https://www.nezilio.com/announcement), [join us](https://www.nezilio.com/research/join) |
-| **[Nezo](https://nezo.nezilio.com)** | Our own programming language — the main language for every upcoming Nezilio project |
+| <img src="./assets/nezo-logo.svg?v=20261223d" alt="Nezo logo" height="30" /> **[Nezo](https://nezo.nezilio.com)** | Our own programming language — the main language for every upcoming Nezilio project |
 | **AVEX OS** | An operating system by Nezilio — *Fast. Clear. Yours.* |
 | **[VEX AI](https://vex.nezilio.com)** | AI workspace — answers, writes, codes and creates images |
 | **[NMRT Research](https://www.nezilio.com/research/nmrt)** | Nevin Multilevel Reality Theory — a speculative model of reality, honestly labelled as such |

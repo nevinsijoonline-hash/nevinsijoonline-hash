@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Nezo Lang">
+  <rect width="1024" height="1024" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="ng" x1="238" y1="673" x2="786" y2="309" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#593df2"/>
+      <stop offset="0.38" stop-color="#4960f4"/>
+      <stop offset="0.70" stop-color="#2d9fea"/>
+      <stop offset="1" stop-color="#20c9e7"/>
+    </linearGradient>
+  </defs>
+  <path d="M411 331 L387 378 L604 644 L629 631 Z" fill="#ffffff" stroke="url(#ng)" stroke-width="11" stroke-linejoin="miter"/>
+  <path d="M369 440 L238 673 L300 669 L407 468" fill="none" stroke="url(#ng)" stroke-width="11" stroke-linejoin="miter" stroke-linecap="butt"/>
+  <path d="M612 404 L725 308 L786 310 L656 578" fill="none" stroke="url(#ng)" stroke-width="11" stroke-linejoin="miter" stroke-linecap="butt"/>
+</svg>
