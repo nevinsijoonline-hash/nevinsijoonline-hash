@@ -35,7 +35,7 @@ Nezilio is currently **unfunded and bootstrapped**, and we are **recruiting** re
 | Project | What it is |
 | :--- | :--- |
 | **[Nezilio](https://www.nezilio.com)** | Global research centre and team for the universe and technology — [announcement](https://www.nezilio.com/announcement), [join us](https://www.nezilio.com/research/join) |
-| <img src="./assets/nezo-logo-white.svg?v=20261223e" alt="Nezo logo" height="30" /> **[Nezo](https://nezo.nezilio.com)** | Our own programming language — the main language for every upcoming Nezilio project |
+| **[Nezo](https://nezo.nezilio.com)** | Our own programming language — the main language for every upcoming Nezilio project |
 | **AVEX OS** | An operating system by Nezilio — *Fast. Clear. Yours.* |
 | **[VEX AI](https://vex.nezilio.com)** | AI workspace — answers, writes, codes and creates images |
 | **[NMRT Research](https://www.nezilio.com/research/nmrt)** | Nevin Multilevel Reality Theory — a speculative model of reality, honestly labelled as such |
@@ -79,7 +79,7 @@ Nezilio is currently **unfunded and bootstrapped**, and we are **recruiting** re
 
 <br />
 
-<img src="https://raw.githubusercontent.com/nevinsijoonline-hash/nevinsijoonline-hash/output/github-contribution-grid-snake-dark.svg?v=20261223" alt="Contribution graph animation" width="100%" />
+<img src="./assets/contributions.svg?v=20261223g" alt="1,268 GitHub contributions in the last year, private contributions included" width="100%" />
 
 </div>
 
