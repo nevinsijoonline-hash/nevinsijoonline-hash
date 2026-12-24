@@ -36,6 +36,7 @@ Nezilio is currently **unfunded and bootstrapped**, and we are **recruiting** re
 | :--- | :--- |
 | **[Nezilio](https://www.nezilio.com)** | Global research centre and team for the universe and technology — [announcement](https://www.nezilio.com/announcement), [join us](https://www.nezilio.com/research/join) |
 | **[Nezo](https://nezo.nezilio.com)** | Our own programming language — the main language for every upcoming Nezilio project |
+| **[SyroConnect Ireland](https://smc.nezilio.com)** | Syro-Malabar Catholic community in Ireland — Holy Qurbana times, 45 Mass centres, events and prayers in Malayalam, Manglish and English; built in Nezo |
 | **AVEX OS** | An operating system by Nezilio — *Fast. Clear. Yours.* |
 | **[VEX AI](https://vex.nezilio.com)** | AI workspace — answers, writes, codes and creates images |
 | **[NMRT Research](https://www.nezilio.com/research/nmrt)** | Nevin Multilevel Reality Theory — a speculative model of reality, honestly labelled as such |
@@ -89,7 +90,7 @@ Nezilio is currently **unfunded and bootstrapped**, and we are **recruiting** re
 
 ### *Fast. Clear. Yours.*
 
-[nezilio.com](https://www.nezilio.com) · [ceo.nezilio.com](https://ceo.nezilio.com) · [nevinprojects.fun](https://nevinprojects.fun) · [nezo.nezilio.com](https://nezo.nezilio.com) · [Announcement](https://www.nezilio.com/announcement) · [Join the team](https://www.nezilio.com/research/join)
+[nezilio.com](https://www.nezilio.com) · [ceo.nezilio.com](https://ceo.nezilio.com) · [nevinprojects.fun](https://nevinprojects.fun) · [nezo.nezilio.com](https://nezo.nezilio.com) · [smc.nezilio.com](https://smc.nezilio.com) · [Announcement](https://www.nezilio.com/announcement) · [Join the team](https://www.nezilio.com/research/join)
 
 <sub>Built level by level. Tested at every step.</sub>
 
